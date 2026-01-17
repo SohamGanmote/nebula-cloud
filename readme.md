@@ -50,8 +50,8 @@ Most cloud platforms are expensive and overkill for personal projects. Nebula Cl
 ### Clone the Repository
 
 ```bash
-git clone https://github.com/SohamGanmote/nebula
-cd nebula
+git clone https://github.com/SohamGanmote/nebula-cloud
+cd nebula-cloud
 ```
 
 ### Install Dependencies
