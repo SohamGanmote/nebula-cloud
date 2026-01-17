@@ -13,6 +13,7 @@ const PACKAGES: PackageCheck[] = [
 	{ id: "nginx", name: "nginx", command: "nginx" },
 	{ id: "pm2", name: "pm2", command: "pm2" },
 	{ id: "node", name: "node", command: "node" },
+	{ id: "git", name: "git", command: "git" },
 ];
 
 async function isInstalled(command: string): Promise<boolean> {
@@ -30,7 +31,7 @@ export async function GET() {
 			id: pkg.id,
 			name: pkg.name,
 			isInstalled: await isInstalled(pkg.command),
-		}))
+		})),
 	);
 
 	return Response.json(results);
